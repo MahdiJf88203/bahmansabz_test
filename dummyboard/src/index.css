@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Color Palette (Dark Theme — Primary) */
+  --bg-primary: #0a0b0f;
+  --bg-secondary: #111318;
+  --bg-tertiary: #1a1d26;
+  --border: #1e2130;
+  --accent-blue: #4f8ef7;
+  --accent-purple: #8b5cf6;
+  --accent-green: #10b981;
+  --accent-red: #ef4444;
+  --text-primary: #f1f5f9;
+  --text-secondary: #8b9ab4;
+  --text-muted: #4a5568;
+
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-bg: rgba(17, 19, 24, 0.72);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Subtle default focus ring */
+:focus-visible {
+  outline: 2px solid rgba(79, 142, 247, 0.7);
+  outline-offset: 2px;
+}
